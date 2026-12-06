@@ -125,6 +125,9 @@ if (typeof tnpscPolityLessons !== "undefined") {
 if (typeof tnpscHistoryLessons !== "undefined") {
   tnpscLessons["Indian History"] = tnpscHistoryLessons;
 }
+if (typeof tnpscCurrentAffairsLessons !== "undefined") {
+  tnpscLessons["Current Affairs"] = tnpscCurrentAffairsLessons;
+}
 
 function openTNPSCStudy(subject, language = "ta") {
   
