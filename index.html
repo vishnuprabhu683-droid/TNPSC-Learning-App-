@@ -70,6 +70,11 @@ nav button{flex:1}
 
 <div class="section-title">🚀 Practice Zone</div>
 <div class="grid">
+<div class="item" onclick="openSection('Daily Challenge')">
+<div class="emoji">📅</div>
+<h3>Daily Challenge</h3>
+<p>தினசரி மாதிரித் தேர்வு</p>
+</div>
 <div class="item" onclick="openSection('Daily Quiz')"><div class="emoji">❓</div><h3>Daily Quiz</h3><p>தினசரி வினாடி வினா</p></div>
 <div class="item" onclick="openSection('Mock Test')"><div class="emoji">⏱️</div><h3>Mock Test</h3><p>மாதிரித் தேர்வு</p></div>
 <div class="item" onclick="openSection('Previous Papers')"><div class="emoji">📄</div><h3>Previous Papers</h3><p>முந்தைய வினாத்தாள்கள்</p></div>
@@ -110,6 +115,11 @@ const oldOpenSection = openSection;
 openSection = function(name) {
   const language =
     localStorage.getItem("tnpscLanguage") || "ta";
+if (name === "Daily Challenge") {
+  setTNPSCLanguage(language);
+  startTNPSCDailyChallenge(language);
+  return;
+}
 
   if (name === "Daily Quiz") {
     setTNPSCLanguage(language);
@@ -122,6 +132,10 @@ openSection = function(name) {
     startTNPSCQuiz("All", "mock");
     return;
   }
+if (name === "Current Affairs") {
+  openTNPSCStudy("Current Affairs", language);
+  return;
+}
 
   if (name === "Tamil") {
     openTNPSCStudy("Tamil Literature", language);
