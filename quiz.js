@@ -1,4 +1,4 @@
-
+ 
 let quizLanguage = "ta";
 let currentQuestion = 0;
 let quizScore = 0;
@@ -189,6 +189,9 @@ const topic = question.topic || "General";
   };
 }
 
+if (!weakData[subject].topics) {
+  weakData[subject].topics = {};
+}
 if (!weakData[subject].topics[topic]) {
   weakData[subject].topics[topic] = {
     attempts: 0,
