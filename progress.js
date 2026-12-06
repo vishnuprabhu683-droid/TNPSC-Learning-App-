@@ -99,6 +99,11 @@ function openTNPSCProgress() {
     ${lang === "ta" ? "பிரீமியம் விவரங்கள்" : "Explore Premium"}
   </button>
 </div>
+<button
+  style="width:100%;margin-top:10px"
+  onclick="openTNPSCTestHistory()">
+  📚 View Test History
+</button>
   
 <p style="margin-top:20px">
         ${tests >= 10 ? "🏅 " + (lang === "ta" ? "தேர்வு சாதனையாளர்!" : "Exam Champion!") : tests >= 1 ? "⭐ " + (lang === "ta" ? "நல்ல தொடக்கம்!" : "Good Start!") : (lang === "ta" ? "உங்கள் முதல் தேர்வைத் தொடங்குங்கள்!" : "Start your first test!")}
