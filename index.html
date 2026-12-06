@@ -130,6 +130,11 @@ if (name === "Membership") {
   return;
 }
 if (name === "Daily Challenge") {
+  if (!tnpscMembership.hasAccess("daily_challenge")) {
+    tnpscMembership.showPremiumMessage("daily_challenge");
+    return;
+  }
+
   setTNPSCLanguage(language);
   startTNPSCDailyChallenge(language);
   return;
