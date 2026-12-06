@@ -185,6 +185,7 @@ ta:"திருக்குறளில் 133 அதிகாரங்கள�
 {
 id:11,
 subject:"Tamil",
+topic:"Tolkappiyam",
 question:{
 en:"Which is the oldest extant Tamil grammar book?",
 ta:"தற்போது கிடைக்கப்பெறும் மிகப் பழமையான தமிழ் இலக்கண நூல் எது?"
@@ -202,6 +203,7 @@ ta:"தொல்காப்பியம் தற்போது கிடை�
 {
 id:12,
 subject:"Tamil",
+topic:"Silappathikaram",
 question:{
 en:"Who wrote Silappathikaram?",
 ta:"சிலப்பதிகாரத்தை இயற்றியவர் யார்?"
@@ -219,6 +221,7 @@ ta:"சிலப்பதிகாரத்தை இயற்றியவர்
 {
 id:13,
 subject:"Tamil",
+topic:"Manimekalai",
 question:{
 en:"Who wrote Manimekalai?",
 ta:"மணிமேகலையை இயற்றியவர் யார்?"
@@ -236,6 +239,7 @@ ta:"மணிமேகலையை இயற்றியவர் சீத்�
 {
 id:14,
 subject:"Tamil",
+topic:"Pathinenmelkanakku",
 question:{
 en:"How many books are there in the Eighteen Major Works (Pathinenmelkanakku)?",
 ta:"பதினெண்மேல்கணக்கில் எத்தனை நூல்கள் உள்ளன?"
@@ -253,6 +257,7 @@ ta:"பதினெண்மேல்கணக்கில் 18 நூல்க
 {
 id:15,
 subject:"Tamil",
+topic:"Thirukkural First Chapter",
 question:{
 en:"Which is the first book in the Thirukkural?",
 ta:"திருக்குறளின் முதல் அதிகாரம் எது?"
@@ -270,6 +275,7 @@ ta:"திருக்குறளின் முதல் அதிகார�
 {
 id:16,
 subject:"Tamil",
+topic:"Thirukkural Divisions",
 question:{
 en:"How many divisions are there in Thirukkural?",
 ta:"திருக்குறளில் எத்தனை பால் உள்ளன?"
@@ -287,6 +293,7 @@ ta:"திருக்குறள் அறம், பொருள், இன�
 {
 id:17,
 subject:"Tamil",
+topic:"Tamil Prose",
 question:{
 en:"Who is known as the Father of Tamil prose?",
 ta:"தமிழ் உரைநடையின் தந்தை என்று அழைக்கப்படுபவர் யார்?"
@@ -304,6 +311,7 @@ ta:"வீரமாமுனிவர் தமிழ் உரைநடைய�
 {
 id:18,
 subject:"Tamil",
+topic:"Seevaka Chinthamani",
 question:{
 en:"Who wrote the Tamil epic Seevaka Chinthamani?",
 ta:"சீவக சிந்தாமணியை இயற்றியவர் யார்?"
@@ -321,6 +329,7 @@ ta:"சீவக சிந்தாமணியை இயற்றியவர�
 {
 id:19,
 subject:"Tamil",
+topic:"Kamba Ramayanam",
 question:{
 en:"Which literary work was written by Kambar?",
 ta:"கம்பர் இயற்றிய நூல் எது?"
@@ -338,6 +347,7 @@ ta:"கம்பர் புகழ்பெற்ற கம்பராமா�
 {
 id:20,
 subject:"Tamil",
+topic:"Naladiyar",
 question:{
 en:"Who wrote Naladiyar?",
 ta:"நாலடியாரை இயற்றியவர்கள் யார்?"
@@ -355,6 +365,7 @@ ta:"நாலடியார் சமண முனிவர்களால் �
 {
 id:21,
 subject:"Tamil",
+topic:"Tamil Alphabet",
 question:{
 en:"How many letters are there in the Tamil alphabet according to traditional classification?",
 ta:"மரபு வழித் தமிழ் எழுத்துகளின் மொத்த எண்ணிக்கை எத்தனை?"
@@ -372,6 +383,7 @@ ta:"தமிழில் 12 உயிரெழுத்துகள், 18 ம�
 {
 id:22,
 subject:"Tamil",
+topic:"Tamil Vowels",
 question:{
 en:"How many vowels are there in Tamil?",
 ta:"தமிழில் உயிரெழுத்துகள் எத்தனை?"
@@ -389,6 +401,7 @@ ta:"தமிழில் 12 உயிரெழுத்துகள் உள�
 {
 id:23,
 subject:"Tamil",
+topic:"Tamil Consonants",
 question:{
 en:"How many consonants are there in Tamil?",
 ta:"தமிழில் மெய்யெழுத்துகள் எத்தனை?"
@@ -406,6 +419,7 @@ ta:"தமிழில் 18 மெய்யெழுத்துகள் உ�
 {
 id:24,
 subject:"Tamil",
+topic:"Kuril Letters",
 question:{
 en:"Which of the following is a short vowel in Tamil?",
 ta:"பின்வருவனவற்றுள் குறில் எழுத்து எது?"
@@ -423,6 +437,7 @@ ta:"அ என்பது குறில் எழுத்தாகும்.
 {
 id:25,
 subject:"Tamil",
+topic:"Nedil Letters",
 question:{
 en:"Which of the following is a long vowel in Tamil?",
 ta:"பின்வருவனவற்றுள் நெடில் எழுத்து எது?"
@@ -440,6 +455,7 @@ ta:"ஏ என்பது நெடில் எழுத்தாகும்.
 {
 id:26,
 subject:"Tamil",
+topic:"Kurinji Landscape",
 question:{
 en:"What is the other name for Kurinji in the five-fold landscape classification?",
 ta:"ஐந்திணைப் பாகுபாட்டில் குறிஞ்சியின் நிலம் எது?"
@@ -457,6 +473,7 @@ ta:"குறிஞ்சி என்பது மலை சார்ந்த 
 {
 id:27,
 subject:"Tamil",
+topic:"Neithal Landscape",
 question:{
 en:"Which landscape is associated with the seashore?",
 ta:"கடலும் கடல் சார்ந்த நிலமும் குறிக்கும் திணை எது?"
@@ -474,6 +491,7 @@ ta:"நெய்தல் என்பது கடலும் கடல் ச
 {
 id:28,
 subject:"Tamil",
+topic:"Subramania Bharathiyar",
 question:{
 en:"Who is popularly known as Mahakavi Bharathiyar?",
 ta:"மகாகவி என்று போற்றப்படுபவர் யார்?"
@@ -491,6 +509,7 @@ ta:"சுப்பிரமணிய பாரதியார் மகாக�
 {
 id:29,
 subject:"Tamil",
+topic:"Pure Tamil Movement",
 question:{
 en:"Who founded the Pure Tamil Movement?",
 ta:"தனித்தமிழ் இயக்கத்தைத் தொடங்கியவர் யார்?"
@@ -508,6 +527,7 @@ ta:"தனித்தமிழ் இயக்கத்தைத் தொட�
 {
 id:30,
 subject:"Tamil",
+topic:"U V Swaminatha Iyer",
 question:{
 en:"Who is known as the Tamil Thatha?",
 ta:"தமிழ்த் தாத்தா என்று அழைக்கப்படுபவர் யார்?"
