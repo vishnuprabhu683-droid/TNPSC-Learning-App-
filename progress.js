@@ -197,6 +197,21 @@ function openTNPSCWeakTopicRevision() {
       <p>${tamil
         ? "உங்கள் தேர்வு முடிவுகளின் அடிப்படையில் கூடுதல் பயிற்சி தேவைப்படும் பாடங்கள்."
         : "Subjects that need more practice based on your test performance."}</p>
+<h4>📌 ${tamil ? "தலைப்பு வாரியான செயல்திறன்" : "Topic-wise Performance"}</h4>
+
+${Object.entries(data.topics || {})
+  .sort((a, b) =>
+    (b[1].wrong / b[1].attempts) -
+    (a[1].wrong / a[1].attempts)
+  )
+  .map(([topic, stats]) => `
+    <div style="padding:10px;margin-top:8px;background:#f3f5f9;border-radius:8px">
+      <strong>${topic}</strong>
+      <p>${tamil ? "முயற்சிகள்" : "Attempts"}: ${stats.attempts}</p>
+      <p>${tamil ? "தவறான பதில்கள்" : "Incorrect"}: ${stats.wrong}</p>
+      <p>${tamil ? "சரியான பதில்கள்" : "Correct"}: ${stats.correct}</p>
+    </div>
+  `).join("")}
 
       ${subjects.length
         ? subjects.map(([subject, data]) => {
