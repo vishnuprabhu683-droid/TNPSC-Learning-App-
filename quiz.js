@@ -172,6 +172,19 @@ function finishTNPSCExam() {
 
   const total = quizQuestions.length;
   const percentage = Math.round((quizScore / total) * 100);
+// Count the Free weekly mock only after submission.
+if (
+  quizMode === "mock" &&
+  window.tnpscPendingFreeMockKey &&
+  !tnpscMembership.hasAccess("unlimited_mock")
+) {
+  localStorage.setItem(
+    window.tnpscPendingFreeMockKey,
+    "used"
+  );
+
+  window.tnpscPendingFreeMockKey = null;
+}
 saveTNPSCResult(quizScore, total);
   const ta = quizLanguage === "ta";
 
