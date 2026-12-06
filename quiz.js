@@ -172,7 +172,30 @@ function finishTNPSCExam() {
 
   const total = quizQuestions.length;
   const percentage = Math.round((quizScore / total) * 100);
-// Count the Free weekly mock only after submission.
+
+  // Save completed test history
+  try {
+    const history = JSON.parse(
+      localStorage.getItem("tnpscTestHistory") || "[]"
+    );
+
+    history.push({
+      date: new Date().toISOString(),
+      type: quizMode,
+      total: total,
+      correct: quizScore,
+      percentage: percentage,
+      subject: "All"
+    });
+
+    localStorage.setItem(
+      "tnpscTestHistory",
+      JSON.stringify(history.slice(-100))
+    );
+  } catch (error) {
+    console.log("Test history could not be saved.");
+  }
+
 if (
   quizMode === "mock" &&
   window.tnpscPendingFreeMockKey &&
