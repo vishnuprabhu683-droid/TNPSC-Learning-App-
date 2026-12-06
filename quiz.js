@@ -178,22 +178,35 @@ function finishTNPSCExam() {
 
     quizQuestions.forEach((question, index) => {
       const subject = question.subject || "General Studies";
+const topic = question.topic || "General";
 
       if (!weakData[subject]) {
-        weakData[subject] = {
-          attempts: 0,
-          correct: 0,
-          wrong: 0
-        };
-      }
+  weakData[subject] = {
+    attempts: 0,
+    correct: 0,
+    wrong: 0,
+    topics: {}
+  };
+}
 
-      weakData[subject].attempts++;
+if (!weakData[subject].topics[topic]) {
+  weakData[subject].topics[topic] = {
+    attempts: 0,
+    correct: 0,
+    wrong: 0
+  };
+}
 
-      if (quizAnswers[index] === question.answer) {
-        weakData[subject].correct++;
-      } else {
-        weakData[subject].wrong++;
-      }
+    weakData[subject].attempts++;
+weakData[subject].topics[topic].attempts++;
+
+if (quizAnswers[index] === question.answer) {
+  weakData[subject].correct++;
+  weakData[subject].topics[topic].correct++;
+} else {
+  weakData[subject].wrong++;
+  weakData[subject].topics[topic].wrong++;
+}
     });
 
     localStorage.setItem(
