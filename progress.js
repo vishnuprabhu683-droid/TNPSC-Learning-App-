@@ -156,3 +156,74 @@ function openTNPSCTestHistory() {
   area.scrollIntoView({ behavior: "smooth" });
 }
 
+function openTNPSCWeakTopicRevision() {
+  const area = document.getElementById("content");
+  const lang = localStorage.getItem("tnpscLanguage") || "ta";
+  const tamil = lang === "ta";
+
+  // Premium access check
+  if (!tnpscMembership.hasAccess("weak_topic_revision")) {
+    tnpscMembership.showPremiumMessage("weak_topic_revision");
+    return;
+  }
+
+  let weakData = {};
+
+  try {
+    weakData = JSON.parse(
+      localStorage.getItem("tnpscWeakTopics") || "{}"
+    );
+  } catch (error) {
+    weakData = {};
+  }
+
+  const subjects = Object.entries(weakData)
+    .filter(([subject, data]) => data.attempts > 0)
+    .sort((a, b) => {
+      const rateA = a[1].wrong / a[1].attempts;
+      const rateB = b[1].wrong / b[1].attempts;
+
+      return rateB - rateA || b[1].wrong - a[1].wrong;
+    });
+
+  area.innerHTML = `
+    <div class="card">
+      <h2>🎯 ${tamil ? "பலவீனமான பாடங்கள்" : "Weak Topic Revision"}</h2>
+      <p>${tamil
+        ? "உங்கள் தேர்வு முடிவுகளின் அடிப்படையில் கூடுதல் பயிற்சி தேவைப்படும் பாடங்கள்."
+        : "Subjects that need more practice based on your test performance."}</p>
+
+      ${subjects.length
+        ? subjects.map(([subject, data]) => {
+            const accuracy = Math.round(
+              (data.correct / data.attempts) * 100
+            );
+
+            const wrongRate = 100 - accuracy;
+
+            return `
+              <div class="card">
+                <h3>${subject}</h3>
+                <p>${tamil ? "மொத்த கேள்விகள்" : "Total Attempts"}: ${data.attempts}</p>
+                <p>${tamil ? "சரியான பதில்கள்" : "Correct"}: ${data.correct}</p>
+                <p>${tamil ? "தவறான பதில்கள்" : "Incorrect"}: ${data.wrong}</p>
+                <h3>${tamil ? "சரியான பதில் விகிதம்" : "Accuracy"}: ${accuracy}%</h3>
+                <p>${tamil ? "கூடுதல் பயிற்சி தேவை" : "Needs more practice"}: ${wrongRate}%</p>
+              </div>
+            `;
+          }).join("")
+        : `<p>${tamil
+            ? "தரவு இல்லை. முதலில் சில வினாடி வினாக்கள் அல்லது மாதிரி தேர்வுகளை முடிக்கவும்."
+            : "No performance data yet. Complete some quizzes or mock tests first."}</p>`
+      }
+
+      <button onclick="openTNPSCProgress()">
+        ${tamil ? "எனது முன்னேற்றத்திற்குத் திரும்பு" : "Back to My Progress"}
+      </button>
+    </div>
+  `;
+
+  area.scrollIntoView({ behavior: "smooth" });
+}
+
+
