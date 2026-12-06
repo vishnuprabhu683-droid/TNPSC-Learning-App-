@@ -108,3 +108,46 @@ function openTNPSCProgress() {
 
   area.scrollIntoView({behavior:"smooth"});
 }
+
+function openTNPSCTestHistory() {
+  const area = document.getElementById("content");
+  const lang = localStorage.getItem("tnpscLanguage") || "ta";
+  const tamil = lang === "ta";
+
+  if (!tnpscMembership.hasAccess("test_history")) {
+    tnpscMembership.showPremiumMessage("test_history");
+    return;
+  }
+
+  let history = [];
+
+  try {
+    history = JSON.parse(
+      localStorage.getItem("tnpscTestHistory") || "[]"
+    );
+  } catch (error) {}
+
+  area.innerHTML = `
+    <div class="card">
+      <h2>📚 ${tamil ? "தேர்வு வரலாறு" : "Test History"}</h2>
+      ${history.length
+        ? history.slice().reverse().map((test, index) => `
+          <div class="card">
+            <strong>${tamil ? "தேர்வு" : "Test"} ${history.length - index}</strong>
+            <p>${new Date(test.date).toLocaleString(tamil ? "ta-IN" : "en-IN")}</p>
+            <p>${tamil ? "வகை" : "Type"}: ${test.type}</p>
+            <p>${tamil ? "மதிப்பெண்" : "Score"}: ${test.correct}/${test.total}</p>
+            <h3>${test.percentage}%</h3>
+          </div>
+        `).join("")
+        : `<p>${tamil ? "இன்னும் தேர்வுகள் முடிக்கப்படவில்லை." : "No completed tests yet."}</p>`
+      }
+      <button onclick="document.getElementById('content').innerHTML=''">
+        ${tamil ? "முகப்புக்குத் திரும்பு" : "Back to Home"}
+      </button>
+    </div>
+  `;
+
+  area.scrollIntoView({ behavior: "smooth" });
+}
+
