@@ -124,6 +124,10 @@ const oldOpenSection = openSection;
 openSection = function(name) {
   const language =
     localStorage.getItem("tnpscLanguage") || "ta";
+if (name === "Membership") {
+  openTNPSCMembership();
+  return;
+}
 if (name === "Daily Challenge") {
   setTNPSCLanguage(language);
   startTNPSCDailyChallenge(language);
