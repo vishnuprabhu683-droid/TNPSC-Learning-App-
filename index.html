@@ -146,11 +146,47 @@ if (name === "Daily Challenge") {
     return;
   }
 
-  if (name === "Mock Test") {
+  
+if (name === "Mock Test") {
+
+  // Premium members get unlimited mock tests.
+  if (tnpscMembership.hasAccess("unlimited_mock")) {
     setTNPSCLanguage(language);
     startTNPSCQuiz("All", "mock");
     return;
   }
+
+  // Identify the current week (Monday to Sunday).
+  const today = new Date();
+  const monday = new Date(today);
+  const day = monday.getDay();
+
+  monday.setDate(monday.getDate() - (day === 0 ? 6 : day - 1));
+
+  const weekKey =
+    monday.getFullYear() + "-" +
+    String(monday.getMonth() + 1).padStart(2, "0") + "-" +
+    String(monday.getDate()).padStart(2, "0");
+
+  const storageKey = "tnpscFreeMockWeek_" + weekKey;
+
+  // Free members get one mock test per week.
+  if (localStorage.getItem(storageKey) === "used") {
+    tnpscMembership.showPremiumMessage("unlimited_mock");
+    return;
+  }
+
+  localStorage.setItem(storageKey, "used");
+
+  setTNPSCLanguage(language);
+  startTNPSCQuiz("All", "mock");
+  return;
+}
+
+if (name === "Current Affairs") {
+  openTNPSCStudy("Current Affairs", language);
+  return;
+}
 if (name === "Current Affairs") {
   openTNPSCStudy("Current Affairs", language);
   return;
