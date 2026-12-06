@@ -118,3 +118,53 @@
   };
 
 })();
+
+window.openTNPSCMembership = function () {
+  const language =
+    localStorage.getItem("tnpscLanguage") || "ta";
+
+  const tamil = language === "ta";
+
+  document.getElementById("content").innerHTML = `
+    <div class="card">
+      <h2>👑 ${tamil ? "உறுப்பினர் திட்டங்கள்" : "Membership Plans"}</h2>
+      <h3>🆓 ${tamil ? "இலவச திட்டம்" : "Free Plan"}</h3>
+      <ul>
+        <li>Lessons in Tamil and English</li>
+        <li>Daily Quiz</li>
+        <li>Basic Progress Tracking</li>
+        <li>Basic Current Affairs</li>
+        <li>Offline Lessons</li>
+      </ul>
+      <p><strong>${tamil ? "விலை: இலவசம்" : "Price: Free"}</strong></p>
+    </div>
+
+    <div class="card">
+      <h3>💎 ${tamil ? "பிரீமியம் திட்டம்" : "Premium Plan"}</h3>
+      <ul>
+        <li>Daily Challenge</li>
+        <li>Unlimited Mock Tests</li>
+        <li>Full Question Bank</li>
+        <li>Advanced Performance Analysis</li>
+        <li>Weak Topic Revision</li>
+        <li>Full Current Affairs Practice</li>
+      </ul>
+      <h3>₹99 / Month</h3>
+      <h3>₹799 / Year</h3>
+      <p style="color:#c07800">
+        ${tamil
+          ? "பிரீமியம் சந்தா விரைவில் அறிமுகப்படுத்தப்படும்."
+          : "Premium subscriptions coming soon."}
+      </p>
+    </div>
+
+    <button onclick="document.getElementById('content').innerHTML=''">
+      ${tamil ? "முகப்புக்குத் திரும்பு" : "Back to Home"}
+    </button>
+  `;
+
+  document.getElementById("content").scrollIntoView({
+    behavior: "smooth"
+  });
+};
+
