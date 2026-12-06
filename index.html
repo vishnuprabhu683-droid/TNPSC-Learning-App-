@@ -176,9 +176,9 @@ if (name === "Mock Test") {
     return;
   }
 
-  localStorage.setItem(storageKey, "used");
+  window.tnpscPendingFreeMockKey = storageKey;
 
-  setTNPSCLanguage(language);
+setTNPSCLanguage(language);
   startTNPSCQuiz("All", "mock");
   return;
 }
