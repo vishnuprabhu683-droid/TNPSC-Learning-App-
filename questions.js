@@ -3,6 +3,7 @@ const questionBank = [
 {
 id:1,
 subject:"Indian Polity",
+topic:"Constitution Making",
 question:{
 en:"When was the Constitution of India adopted?",
 ta:"இந்திய அரசியலமைப்பு எப்போது ஏற்றுக்கொள்ளப்பட்டது?"
@@ -20,6 +21,7 @@ ta:"இந்திய அரசியலமைப்பு 26 நவம்ப�
 {
 id:2,
 subject:"Tamil",
+topic:"Thirukkural",
 question:{
 en:"Who wrote Thirukkural?",
 ta:"திருக்குறளை இயற்றியவர் யார்?"
@@ -37,6 +39,7 @@ ta:"திருக்குறளை இயற்றியவர் தமி�
 {
 id:3,
 subject:"Indian History",
+topic:"Mughal Empire",
 question:{
 en:"Who founded the Mughal Empire in India?",
 ta:"இந்தியாவில் முகலாயப் பேரரசை நிறுவியவர் யார்?"
@@ -54,6 +57,7 @@ ta:"1526 ஆம் ஆண்டு நடைபெற்ற முதல் ப�
 {
 id:4,
 subject:"Tamil Nadu",
+topic:"Tamil Nadu Geography",
 question:{
 en:"What is the capital of Tamil Nadu?",
 ta:"தமிழ்நாட்டின் தலைநகரம் எது?"
@@ -71,6 +75,7 @@ ta:"சென்னை தமிழ்நாட்டின் தலைநக�
 {
 id:5,
 subject:"Indian Polity",
+topic:"Fundamental Rights",
 question:{
 en:"Fundamental Rights are included in which part of the Indian Constitution?",
 ta:"இந்திய அரசியலமைப்பின் எந்தப் பகுதியில் அடிப்படை உரிமைகள் இடம்பெற்றுள்ளன?"
@@ -88,6 +93,7 @@ ta:"அடிப்படை உரிமைகள் இந்திய அர�
 {
 id:6,
 subject:"Science",
+topic:"Solar System",
 question:{
 en:"Which planet is known as the Red Planet?",
 ta:"சிவப்பு கோள் என்று அழைக்கப்படுவது எது?"
@@ -105,6 +111,7 @@ ta:"சிவப்பு நிறத் தோற்றம் காரணம�
 {
 id:7,
 subject:"Aptitude",
+topic:"Multiplication",
 question:{
 en:"What is 15 × 12?",
 ta:"15 × 12 இன் விடை என்ன?"
@@ -122,6 +129,7 @@ ta:"15 ஐ 12 ஆல் பெருக்கினால் 180 கிடைக
 {
 id:8,
 subject:"Indian Geography",
+topic:"Continents",
 question:{
 en:"Which is the largest continent in the world?",
 ta:"உலகின் மிகப்பெரிய கண்டம் எது?"
@@ -139,6 +147,7 @@ ta:"பரப்பளவில் ஆசியா உலகின் மிக�
 {
 id:9,
 subject:"Indian Polity",
+topic:"President of India",
 question:{
 en:"Who is the constitutional head of the Indian Union?",
 ta:"இந்திய ஒன்றியத்தின் அரசியலமைப்புத் தலைவராக இருப்பவர் யார்?"
@@ -156,6 +165,7 @@ ta:"இந்திய ஒன்றியத்தின் அரசியல�
 {
 id:10,
 subject:"Tamil Literature",
+topic:"Thirukkural Structure",
 question:{
 en:"How many couplets are there in Thirukkural?",
 ta:"திருக்குறளில் மொத்தம் எத்தனை குறட்பாக்கள் உள்ளன?"
