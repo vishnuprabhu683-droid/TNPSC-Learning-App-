@@ -170,6 +170,41 @@ function finishTNPSCExam() {
     return score + (quizAnswers[index] === question.answer ? 1 : 0);
   }, 0);
 
+  // Record subject-wise performance for Weak Topic Revision
+  try {
+    const weakData = JSON.parse(
+      localStorage.getItem("tnpscWeakTopics") || "{}"
+    );
+
+    quizQuestions.forEach((question, index) => {
+      const subject = question.subject || "General Studies";
+
+      if (!weakData[subject]) {
+        weakData[subject] = {
+          attempts: 0,
+          correct: 0,
+          wrong: 0
+        };
+      }
+
+      weakData[subject].attempts++;
+
+      if (quizAnswers[index] === question.answer) {
+        weakData[subject].correct++;
+      } else {
+        weakData[subject].wrong++;
+      }
+    });
+
+    localStorage.setItem(
+      "tnpscWeakTopics",
+      JSON.stringify(weakData)
+    );
+  } catch (error) {
+    console.log("Weak topic data could not be saved.");
+  }
+
+
   const total = quizQuestions.length;
   const percentage = Math.round((quizScore / total) * 100);
 
