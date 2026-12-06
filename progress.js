@@ -82,7 +82,25 @@ function openTNPSCProgress() {
         </div>
       </div>
 
-      <p style="margin-top:20px">
+    
+<div class="card" style="border:1px solid #e3ad35;margin-top:15px">
+  <h3>👑 ${lang === "ta"
+    ? "மேம்பட்ட செயல்திறன் பகுப்பாய்வு"
+    : "Advanced Performance Analysis"}</h3>
+
+  <p>
+    ${lang === "ta"
+      ? "பாட வாரியான மதிப்பீடு, பலவீனமான தலைப்புகள் மற்றும் விரிவான தேர்வு வரலாறு."
+      : "Subject-wise analysis, weak topics and detailed test history."}
+  </p>
+
+  <button class="primary"
+    onclick="tnpscMembership.showPremiumMessage('detailed_analytics')">
+    ${lang === "ta" ? "பிரீமியம் விவரங்கள்" : "Explore Premium"}
+  </button>
+</div>
+  
+<p style="margin-top:20px">
         ${tests >= 10 ? "🏅 " + (lang === "ta" ? "தேர்வு சாதனையாளர்!" : "Exam Champion!") : tests >= 1 ? "⭐ " + (lang === "ta" ? "நல்ல தொடக்கம்!" : "Good Start!") : (lang === "ta" ? "உங்கள் முதல் தேர்வைத் தொடங்குங்கள்!" : "Start your first test!")}
       </p>
     </div>
