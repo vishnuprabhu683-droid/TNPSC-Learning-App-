@@ -185,7 +185,7 @@ if (subject === "General Studies") {
           <p>${language === "ta" ? lesson.ta : lesson.en}</p>
           <strong>${language === "ta" ? "முக்கிய குறிப்புகள்" : "Important Points"}</strong>
           <ul>
-            ${lesson.points.map(p => `<li>${p}</li>`).join("")}
+            ${(lesson.points || []).map(p => `<li>${p}</li>`).join("")}
           </ul>
         </div>
       `).join("")}
