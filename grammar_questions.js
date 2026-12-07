@@ -1002,4 +1002,505 @@ const grammarQuestionBank = [
   }
 }
 
+{
+  id: 2051,
+  subject: "Tamil Grammar",
+  topic: "யாப்பிலக்கணம்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which branch of Tamil grammar deals with the structure of poetry?",
+    ta: "செய்யுளின் அமைப்பை விளக்கும் இலக்கணப் பிரிவு எது?"
+  },
+  options: {
+    en: ["எழுத்திலக்கணம்", "சொல்லிலக்கணம்", "யாப்பிலக்கணம்", "அணியிலக்கணம்"],
+    ta: ["எழுத்திலக்கணம்", "சொல்லிலக்கணம்", "யாப்பிலக்கணம்", "அணியிலக்கணம்"]
+  },
+  answer: 2,
+  explanation: {
+    en: "யாப்பிலக்கணம் explains the structure and metrical rules of Tamil poetry.",
+    ta: "செய்யுளின் உறுப்புகள் மற்றும் ஓசை அமைப்பு தொடர்பான விதிகளை விளக்குவது யாப்பிலக்கணம்."
+  }
+},
+{
+  id: 2052,
+  subject: "Tamil Grammar",
+  topic: "யாப்பு உறுப்புகள்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "How many basic components are traditionally identified in Tamil prosody?",
+    ta: "யாப்பிலக்கணத்தில் அடிப்படை உறுப்புகள் எத்தனை?"
+  },
+  options: {
+    en: ["Four", "Five", "Six", "Eight"],
+    ta: ["நான்கு", "ஐந்து", "ஆறு", "எட்டு"]
+  },
+  answer: 2,
+  explanation: {
+    en: "The six components are எழுத்து, அசை, சீர், தளை, அடி and தொடை.",
+    ta: "எழுத்து, அசை, சீர், தளை, அடி, தொடை ஆகிய ஆறும் யாப்பின் அடிப்படை உறுப்புகள்."
+  }
+},
+{
+  id: 2053,
+  subject: "Tamil Grammar",
+  topic: "அசை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What are the two main types of அசை?",
+    ta: "அசையின் முக்கிய வகைகள் யாவை?"
+  },
+  options: {
+    en: ["குறில் and நெடில்", "நேர் and நிரை", "மோனை and எதுகை", "அகம் and புறம்"],
+    ta: ["குறில், நெடில்", "நேர், நிரை", "மோனை, எதுகை", "அகம், புறம்"]
+  },
+  answer: 1,
+  explanation: {
+    en: "The two main types of asai are நேர் and நிரை.",
+    ta: "அசை நேர் அசை, நிரை அசை என இரு வகைப்படும்."
+  }
+},
+{
+  id: 2054,
+  subject: "Tamil Grammar",
+  topic: "நேர் அசை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which is a basic example of a நேர் அசை?",
+    ta: "நேர் அசைக்கு எடுத்துக்காட்டு எது?"
+  },
+  options: {
+    en: ["கல்", "கடல்", "மலர்", "நிலா"],
+    ta: ["கல்", "கடல்", "மலர்", "நிலா"]
+  },
+  answer: 0,
+  explanation: {
+    en: "கல் is a single closed syllable and is an example of a நேர் அசை.",
+    ta: "கல் என்பது ஒற்றை ஒலியசையாக அமைந்து நேர் அசைக்கு எடுத்துக்காட்டாகும்."
+  }
+},
+{
+  id: 2055,
+  subject: "Tamil Grammar",
+  topic: "நிரை அசை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which word is an example of a நிரை அசை?",
+    ta: "நிரை அசைக்கு எடுத்துக்காட்டு எது?"
+  },
+  options: {
+    en: ["கல்", "பார்", "கடல்", "தீ"],
+    ta: ["கல்", "பார்", "கடல்", "தீ"]
+  },
+  answer: 2,
+  explanation: {
+    en: "கடல் begins with a short vowel followed by another syllabic element, forming a நிரை pattern.",
+    ta: "கடல் என்ற சொல்லின் முதல் அசை குறிலைத் தொடர்ந்து வரும் அமைப்பால் நிரை அசையாகும்."
+  }
+},
+{
+  id: 2056,
+  subject: "Tamil Grammar",
+  topic: "சீர்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is a சீர் in Tamil prosody?",
+    ta: "யாப்பிலக்கணத்தில் சீர் என்பது யாது?"
+  },
+  options: {
+    en: ["A combination of asai", "A type of vowel", "A punctuation mark", "A prose paragraph"],
+    ta: ["அசைகள் சேர்ந்து அமைவது", "ஓர் உயிரெழுத்து", "நிறுத்தற்குறி", "உரைநடைப் பத்தி"]
+  },
+  answer: 0,
+  explanation: {
+    en: "A சீர் is a metrical unit formed by combining one or more asai.",
+    ta: "ஒன்று அல்லது அதற்கு மேற்பட்ட அசைகள் இணைந்து அமைவது சீர் எனப்படும்."
+  }
+},
+{
+  id: 2057,
+  subject: "Tamil Grammar",
+  topic: "ஓரசைச்சீர்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is an ஓரசைச்சீர்?",
+    ta: "ஓரசைச்சீர் என்பது எது?"
+  },
+  options: {
+    en: ["A metrical unit with one asai", "A unit with two lines", "A unit with four letters", "A type of rhyme"],
+    ta: ["ஓர் அசையால் அமைந்த சீர்", "இரண்டு அடிகளைக் கொண்டது", "நான்கு எழுத்துகளைக் கொண்டது", "ஒரு தொடை வகை"]
+  },
+  answer: 0,
+  explanation: {
+    en: "A metrical unit consisting of a single asai is called ஓரசைச்சீர்.",
+    ta: "ஓர் அசையால் அமைந்த சீர் ஓரசைச்சீர் எனப்படும்."
+  }
+},
+{
+  id: 2058,
+  subject: "Tamil Grammar",
+  topic: "தளை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What does தளை describe in Tamil prosody?",
+    ta: "யாப்பிலக்கணத்தில் தளை எதைக் குறிக்கிறது?"
+  },
+  options: {
+    en: ["The connection between successive feet", "The meaning of a poem", "The number of chapters", "The title of a poem"],
+    ta: ["அடுத்தடுத்த சீர்களின் இணைப்பு", "பாடலின் பொருள்", "நூலின் அதிகார எண்ணிக்கை", "பாடலின் தலைப்பு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "தளை describes the metrical relationship between successive சீர்கள்.",
+    ta: "ஒரு சீருக்கும் அடுத்த சீருக்கும் இடையே உள்ள யாப்பு தொடர்பு தளை எனப்படும்."
+  }
+},
+{
+  id: 2059,
+  subject: "Tamil Grammar",
+  topic: "அடி",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is an அடி in Tamil poetry?",
+    ta: "செய்யுளில் அடி என்பது யாது?"
+  },
+  options: {
+    en: ["A line of poetry", "A single letter", "A chapter heading", "A prose sentence only"],
+    ta: ["செய்யுளின் ஒரு வரி", "ஓர் எழுத்து", "அதிகாரத் தலைப்பு", "உரைநடை வாக்கியம் மட்டும்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "An அடி is a line in a metrical poem.",
+    ta: "செய்யுளில் அமைந்துள்ள ஒவ்வொரு வரியும் அடி எனப்படும்."
+  }
+},
+{
+  id: 2060,
+  subject: "Tamil Grammar",
+  topic: "தொடை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which feature is associated with தொடை in poetry?",
+    ta: "செய்யுளில் தொடை எதனுடன் தொடர்புடையது?"
+  },
+  options: {
+    en: ["Sound links between words or lines", "Only sentence length", "Only punctuation", "Only word meanings"],
+    ta: ["சொற்கள் அல்லது அடிகளுக்கிடையிலான ஓசைத் தொடர்பு", "வாக்கிய நீளம் மட்டும்", "நிறுத்தற்குறிகள் மட்டும்", "சொற்பொருள் மட்டும்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "தொடை creates sound relationships between words or lines through patterns such as மோனை and எதுகை.",
+    ta: "மோனை, எதுகை போன்ற ஓசைத் தொடர்புகளை உருவாக்குவது தொடையாகும்."
+  }
+},
+{
+  id: 2061,
+  subject: "Tamil Grammar",
+  topic: "மோனை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is மோனை?",
+    ta: "மோனை என்பது யாது?"
+  },
+  options: {
+    en: ["Similarity of the initial sound or letter", "Similarity of the second letter only", "Opposite meanings", "Repeated sentence endings"],
+    ta: ["முதலெழுத்து ஒன்றி வருதல்", "இரண்டாம் எழுத்து மட்டும் ஒன்றி வருதல்", "எதிர்ப்பொருள் வருதல்", "வாக்கிய முடிவு மீண்டும் வருதல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "மோனை occurs when words share the same or corresponding initial sound.",
+    ta: "சொற்களின் முதலெழுத்து அல்லது முதல் ஒலி ஒன்றி வருவது மோனை."
+  }
+},
+{
+  id: 2062,
+  subject: "Tamil Grammar",
+  topic: "எதுகை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which feature identifies எதுகை?",
+    ta: "எதுகையை அடையாளம் காண உதவும் இயல்பு எது?"
+  },
+  options: {
+    en: ["Similarity of the second letter with matching initial vowel length", "Same final word", "Opposite meanings", "Same number of sentences"],
+    ta: ["முதலெழுத்தின் அளவு ஒத்து இரண்டாம் எழுத்து ஒன்றி வருதல்", "இறுதிச் சொல் ஒன்றாக இருத்தல்", "எதிர்ப்பொருள் வருதல்", "வாக்கிய எண்ணிக்கை ஒன்றாக இருத்தல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "எதுகை is identified by correspondence in the second letter, with the initial vowel length matching.",
+    ta: "முதலெழுத்தின் அளவு ஒத்து இரண்டாம் எழுத்து ஒன்றி வருவது எதுகை."
+  }
+},
+{
+  id: 2063,
+  subject: "Tamil Grammar",
+  topic: "இயைபு",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is இயைபு in Tamil prosody?",
+    ta: "இயைபுத் தொடை என்பது யாது?"
+  },
+  options: {
+    en: ["Similarity of ending sounds", "Similarity of initial sounds", "A change in tense", "A case suffix"],
+    ta: ["இறுதி எழுத்து அல்லது ஓசை ஒன்றி வருதல்", "முதலெழுத்து ஒன்றி வருதல்", "காலம் மாறுதல்", "வேற்றுமை உருபு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "இயைபு is based on matching or similar ending sounds.",
+    ta: "சொற்களின் இறுதி எழுத்து அல்லது ஓசை ஒன்றி வருவது இயைபு."
+  }
+},
+{
+  id: 2064,
+  subject: "Tamil Grammar",
+  topic: "அணியிலக்கணம்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which branch of grammar deals with literary figures of speech?",
+    ta: "செய்யுளில் அணிகளை விளக்கும் இலக்கணப் பிரிவு எது?"
+  },
+  options: {
+    en: ["யாப்பிலக்கணம்", "அணியிலக்கணம்", "எழுத்திலக்கணம்", "புணர்ச்சியிலக்கணம்"],
+    ta: ["யாப்பிலக்கணம்", "அணியிலக்கணம்", "எழுத்திலக்கணம்", "புணர்ச்சியிலக்கணம்"]
+  },
+  answer: 1,
+  explanation: {
+    en: "அணியிலக்கணம் explains figures of speech and techniques that enhance literary expression.",
+    ta: "செய்யுளின் அழகையும் பொருள் வெளிப்பாட்டையும் சிறப்பிக்கும் அணிகளை விளக்குவது அணியிலக்கணம்."
+  }
+},
+{
+  id: 2065,
+  subject: "Tamil Grammar",
+  topic: "தன்மையணி",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is the main feature of தன்மையணி?",
+    ta: "தன்மையணியின் சிறப்பியல்பு எது?"
+  },
+  options: {
+    en: ["Describing an object as it is", "Comparing two objects", "Using a question", "Repeating a word"],
+    ta: ["ஒரு பொருளின் இயல்பை உள்ளவாறு கூறுதல்", "இரு பொருள்களை ஒப்பிடுதல்", "வினா எழுப்புதல்", "ஒரு சொல்லை மீண்டும் கூறுதல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "தன்மையணி describes the nature or qualities of an object directly.",
+    ta: "ஒரு பொருளின் இயல்பு அல்லது பண்புகளை உள்ளவாறு எடுத்துரைப்பது தன்மையணி."
+  }
+},
+{
+  id: 2066,
+  subject: "Tamil Grammar",
+  topic: "உயர்வு நவிற்சியணி",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which device deliberately exaggerates a quality?",
+    ta: "ஒரு பொருளின் பண்பை மிகைப்படுத்திக் கூறும் அணி எது?"
+  },
+  options: {
+    en: ["உயர்வு நவிற்சியணி", "உவமை அணி", "தன்மையணி", "சொற்பொருள் அணி"],
+    ta: ["உயர்வு நவிற்சியணி", "உவமை அணி", "தன்மையணி", "சொற்பொருள் அணி"]
+  },
+  answer: 0,
+  explanation: {
+    en: "உயர்வு நவிற்சியணி intentionally exaggerates a feature for emphasis.",
+    ta: "ஒரு பொருளின் இயல்பை மிகைப்படுத்திக் கூறுவது உயர்வு நவிற்சியணி."
+  }
+},
+{
+  id: 2067,
+  subject: "Tamil Grammar",
+  topic: "இரட்டைக்கிளவி",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is a இரட்டைக்கிளவி?",
+    ta: "இரட்டைக்கிளவி என்பது யாது?"
+  },
+  options: {
+    en: ["A word repeated as a pair whose parts do not usually stand independently with the same meaning", "Two unrelated sentences", "A word with two meanings only", "A pair of nouns"],
+    ta: ["பிரித்தால் தனிப்பொருள் தராத வகையில் இரட்டித்து வரும் சொல்", "தொடர்பில்லாத இரண்டு வாக்கியங்கள்", "இரு பொருள் மட்டும் தரும் சொல்", "இரண்டு பெயர்ச்சொற்கள்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "A இரட்டைக்கிளவி is a reduplicated expression whose parts generally do not function independently with the same meaning.",
+    ta: "பிரித்தால் தனிப்பொருள் தராமல் இரட்டித்து வரும் சொல் இரட்டைக்கிளவி எனப்படும்."
+  }
+},
+{
+  id: 2068,
+  subject: "Tamil Grammar",
+  topic: "அடுக்குத்தொடர்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Which expression is an example of an அடுக்குத்தொடர்?",
+    ta: "அடுக்குத்தொடருக்கு எடுத்துக்காட்டு எது?"
+  },
+  options: {
+    en: ["வா வா", "சலசல", "கலகல", "படபட"],
+    ta: ["வா வா", "சலசல", "கலகல", "படபட"]
+  },
+  answer: 0,
+  explanation: {
+    en: "வா வா repeats a meaningful word to express emphasis or repeated calling.",
+    ta: "வா வா என்பது பொருள் தரும் சொல்லை வலியுறுத்தி மீண்டும் கூறும் அடுக்குத்தொடராகும்."
+  }
+},
+{
+  id: 2069,
+  subject: "Tamil Grammar",
+  topic: "மரபுத்தொடர்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is a மரபுத்தொடர்?",
+    ta: "மரபுத்தொடர் என்பது யாது?"
+  },
+  options: {
+    en: ["A conventional expression with a special established meaning", "A random collection of letters", "A mathematical formula", "A type of vowel"],
+    ta: ["மரபாக வழங்கி வரும் சிறப்புப் பொருள் தரும் சொற்றொடர்", "எழுத்துகளின் சீரற்ற தொகுப்பு", "கணிதச் சூத்திரம்", "உயிரெழுத்து வகை"]
+  },
+  answer: 0,
+  explanation: {
+    en: "A மரபுத்தொடர் is an established expression whose meaning is understood through usage and tradition.",
+    ta: "மரபுவழியாகப் பயன்பட்டு வரும் குறிப்பிட்ட பொருளைத் தரும் சொற்றொடர் மரபுத்தொடர்."
+  }
+},
+{
+  id: 2070,
+  subject: "Tamil Grammar",
+  topic: "பழமொழி",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is the main purpose of a proverb?",
+    ta: "பழமொழியின் முக்கிய நோக்கம் என்ன?"
+  },
+  options: {
+    en: ["To express inherited wisdom briefly", "To list grammatical letters", "To describe a scientific experiment", "To give a person's address"],
+    ta: ["மரபுவழி அனுபவ அறிவைச் சுருக்கமாக உணர்த்துதல்", "எழுத்துகளைப் பட்டியலிடுதல்", "அறிவியல் பரிசோதனையை விளக்குதல்", "ஒருவரின் முகவரியைக் கூறுதல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "Proverbs express the experience and wisdom of people in a concise form.",
+    ta: "மக்களின் அனுபவத்தையும் அறிவுரையையும் சுருக்கமாக வெளிப்படுத்துவது பழமொழி."
+  }
+},
+{
+  id: 2071,
+  subject: "Tamil Grammar",
+  topic: "பிழை திருத்தம்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the correctly spelled word.",
+    ta: "பிழையின்றி எழுதப்பட்ட சொல்லைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["வாழ்த்து", "வாழ்து", "வால்த்து", "வாழ்தூ"],
+    ta: ["வாழ்த்து", "வாழ்து", "வால்த்து", "வாழ்தூ"]
+  },
+  answer: 0,
+  explanation: {
+    en: "வாழ்த்து is the correct spelling.",
+    ta: "வாழ்த்து என்பதே சரியான எழுத்து வடிவமாகும்."
+  }
+},
+{
+  id: 2072,
+  subject: "Tamil Grammar",
+  topic: "சொல் திருத்தம்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the correctly spelled word.",
+    ta: "சரியான சொல்லைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["முயற்சி", "முயர்ச்சி", "முயற்ச்சி", "முயர்ச்சி"],
+    ta: ["முயற்சி", "முயர்ச்சி", "முயற்ச்சி", "முயர்ச்சி"]
+  },
+  answer: 0,
+  explanation: {
+    en: "முயற்சி is the correct spelling.",
+    ta: "முயற்சி என்பதே சரியான எழுத்து வடிவமாகும்."
+  }
+},
+{
+  id: 2073,
+  subject: "Tamil Grammar",
+  topic: "வாக்கியப் பிழை",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the grammatically correct sentence.",
+    ta: "இலக்கணப்படி அமைந்த சரியான வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["அவர்கள் வந்தார்கள்.", "அவர்கள் வந்தான்.", "அவர்கள் வந்தது.", "அவர்கள் வந்தாள்."],
+    ta: ["அவர்கள் வந்தார்கள்.", "அவர்கள் வந்தான்.", "அவர்கள் வந்தது.", "அவர்கள் வந்தாள்."]
+  },
+  answer: 0,
+  explanation: {
+    en: "அவர்கள் is plural or honorific, so வந்தார்கள் agrees with it.",
+    ta: "அவர்கள் என்பது பலர்பால் அல்லது மரியாதைப் பன்மையைக் குறிக்கும்; அதற்கேற்ப வந்தார்கள் என்பது சரியான வினைமுற்று."
+  }
+},
+{
+  id: 2074,
+  subject: "Tamil Grammar",
+  topic: "எதிர்ச்சொல்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is the antonym of உயர்வு?",
+    ta: "உயர்வு என்பதன் எதிர்ச்சொல் எது?"
+  },
+  options: {
+    en: ["வளர்ச்சி", "தாழ்வு", "பெருமை", "மேன்மை"],
+    ta: ["வளர்ச்சி", "தாழ்வு", "பெருமை", "மேன்மை"]
+  },
+  answer: 1,
+  explanation: {
+    en: "தாழ்வு is the antonym of உயர்வு.",
+    ta: "உயர்வு என்பதன் எதிர்ச்சொல் தாழ்வு."
+  }
+},
+{
+  id: 2075,
+  subject: "Tamil Grammar",
+  topic: "ஒருமை பன்மை",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is the plural form of மரம்?",
+    ta: "மரம் என்பதன் பன்மை வடிவம் எது?"
+  },
+  options: {
+    en: ["மரங்கள்", "மரத்தால்", "மரத்தில்", "மரத்தின்"],
+    ta: ["மரங்கள்", "மரத்தால்", "மரத்தில்", "மரத்தின்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "மரங்கள் is the plural form of மரம்.",
+    ta: "மரம் என்பதன் பன்மை வடிவம் மரங்கள்."
+  }
+}
+
 ];
