@@ -443,4 +443,85 @@ const tnpscGrammarLessons = [
     ]
   }
 
+  ,
+  {
+    title: "எதுகை – Etukai",
+    en: "Etukai is a Tamil poetic sound device in which the second letter of corresponding words or lines has the same sound, following the traditional prosodic pattern.",
+    ta: "செய்யுளில் அடிகளின் அல்லது சீர்களின் இரண்டாம் எழுத்து ஒன்றி வருவது எதுகை எனப்படும்.",
+    points: [
+      "எதுகை என்பது செய்யுளின் ஓசை நயத்தை மேம்படுத்தும்.",
+      "இரண்டாம் எழுத்தின் ஒற்றுமையைக் கவனிக்க வேண்டும்.",
+      "அடிதோறும் எதுகை அமைவதைப் பயில வேண்டும்.",
+      "எதுகை, மோனை இரண்டையும் வேறுபடுத்தி அறிய வேண்டும்."
+    ]
+  },
+  {
+    title: "மோனை – Monai",
+    en: "Monai is a Tamil poetic sound device based on the similarity of the first letter or sound in corresponding words.",
+    ta: "செய்யுளில் அடிகளின் அல்லது சீர்களின் முதலில் வரும் எழுத்து ஒன்றி வருவது மோனை எனப்படும்.",
+    points: [
+      "முதல் எழுத்தின் ஒற்றுமை மோனையின் அடிப்படை.",
+      "செய்யுளுக்கு ஓசை நயம் அளிக்கிறது.",
+      "மோனை அமைப்பைக் கண்டறியும் பயிற்சி செய்ய வேண்டும்.",
+      "மோனை – முதல் எழுத்து; எதுகை – இரண்டாம் எழுத்து."
+    ]
+  },
+  {
+    title: "இயைபு – Iyaipu",
+    en: "Iyaipu is a Tamil poetic sound device involving matching sounds, commonly at the ends of lines or words.",
+    ta: "செய்யுளில் அடிகளின் அல்லது சொற்களின் இறுதியில் ஒத்த ஓசை அமைவது இயைபு எனப்படும்.",
+    points: [
+      "இறுதி எழுத்து அல்லது ஓசையின் ஒற்றுமையை கவனிக்க வேண்டும்.",
+      "செய்யுளின் ஓசை அமைப்பை அழகுபடுத்துகிறது.",
+      "மோனை, எதுகை, இயைபு ஆகியவற்றின் வேறுபாடுகளை அறிய வேண்டும்."
+    ]
+  },
+  {
+    title: "அணி இலக்கணம் – Figures of Speech",
+    en: "Ani Ilakkanam explains the literary techniques that add beauty, meaning and expressive power to Tamil poetry and writing.",
+    ta: "செய்யுளுக்கும் உரைநடைக்கும் அழகையும் சிறப்பையும் தரும் இலக்கிய உத்திகளை விளக்குவது அணி இலக்கணம் எனப்படும்.",
+    points: [
+      "உவமை அணி",
+      "உருவக அணி",
+      "பிற அணிகளும் அவற்றின் இலக்கியப் பயன்பாடுகளும்",
+      "அணியின் பெயரையும் எடுத்துக்காட்டையும் பொருத்திப் பயில வேண்டும்."
+    ]
+  },
+  {
+    title: "உவமை அணி – Simile",
+    en: "A simile compares one thing with another using an explicit word of comparison.",
+    ta: "ஒரு பொருளை மற்றொரு பொருளுடன் போன்ற, அன்ன, ஒத்த முதலிய உவம உருபுகளால் ஒப்பிட்டுக் கூறுவது உவமை அணி எனப்படும்.",
+    points: [
+      "அவள் முகம் நிலவைப் போன்றது.",
+      "வீரன் சிங்கத்தைப் போன்றவன்.",
+      "போல, போன்ற, அன்ன ஆகியவை உவம உருபுகள்.",
+      "ஒப்பிடப்படும் பொருள்களைக் கண்டறிய வேண்டும்."
+    ]
+  },
+  {
+    title: "உருவக அணி – Metaphor",
+    en: "A metaphor presents one thing directly as another, without using an explicit comparison word.",
+    ta: "உவமிக்கப்படும் பொருளையும் உவமையாகக் கூறப்படும் பொருளையும் வேறுபாடின்றி ஒன்றாகக் கூறுவது உருவக அணி எனப்படும்.",
+    points: [
+      "அவள் முகம் நிலவு.",
+      "வீரன் சிங்கம்.",
+      "உவமை அணியில் ஒப்பீடு வெளிப்படையாக இருக்கும்.",
+      "உருவக அணியில் ஒன்றாகவே கூறப்படும்."
+    ]
+  },
+  {
+    title: "செய்யுள் இலக்கணம் – Tamil Poetic Grammar",
+    en: "Tamil poetic grammar explains the structure, rhythm and formal elements of traditional Tamil poetry.",
+    ta: "தமிழ்ச் செய்யுளின் அமைப்பு, ஓசை, அசை, சீர், தளை, அடி, தொடை ஆகியவற்றை விளக்குவது செய்யுள் இலக்கணம் எனப்படும்.",
+    points: [
+      "எழுத்து – செய்யுளின் அடிப்படை ஒலி அலகு",
+      "அசை – நேர், நிரை",
+      "சீர் – அசைகளின் சேர்க்கை",
+      "தளை – சீர்களின் தொடர்பு",
+      "அடி – செய்யுளின் வரி",
+      "தொடை – மோனை, எதுகை, இயைபு"
+    ]
+  }
+];
+
 ];
