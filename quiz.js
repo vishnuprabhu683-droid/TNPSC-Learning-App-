@@ -14,9 +14,16 @@ function startTNPSCQuiz(subject = "All", mode = "practice") {
     return;
   }
 
-  quizQuestions = subject === "All"
-    ? [...questionBank]
-    : questionBank.filter(q => q.subject === subject);
+  const allQuestions = [
+  ...questionBank,
+  ...(typeof tamilLiteratureQuestionBank !== "undefined"
+    ? tamilLiteratureQuestionBank
+    : [])
+];
+
+quizQuestions = subject === "All"
+  ? [...allQuestions]
+  : allQuestions.filter(q => q.subject === subject);
 
   if (!quizQuestions.length) {
     alert("No questions available.");
