@@ -191,4 +191,88 @@ const tnpscGrammarLessons = [
       "வாக்கிய அமைப்பைப் பிழையின்றி எழுதுதல்"
     ]
   }
+
+  ,
+  {
+    title: "உரிச்சொற்கள் – Qualifying Words",
+    en: "Words that express qualities or characteristics of objects, people or actions are called qualifying words.",
+    ta: "பொருள், பண்பு அல்லது செயலைச் சிறப்பித்துக் கூறும் சொற்கள் உரிச்சொற்கள் எனப்படும்.",
+    points: [
+      "நனி – மிகுதி",
+      "சால – மிகுதி",
+      "கடி – காவல், கூர்மை போன்ற பல பொருள்கள்",
+      "உரிச்சொற்கள் பல பொருள்களில் வரலாம்."
+    ]
+  },
+  {
+    title: "இடைச்சொற்கள் – Particles",
+    en: "Words that connect or establish relationships between other words in a sentence are called particles.",
+    ta: "பெயர்ச்சொல் மற்றும் வினைச்சொற்களுடன் இணைந்து அவற்றின் பொருளைச் சிறப்பிக்கும் சொற்கள் இடைச்சொற்கள் எனப்படும்.",
+    points: [
+      "உம் – அவனும் வந்தான்",
+      "ஏ – அவனே செய்தான்",
+      "ஆ – அவனா வந்தான்?",
+      "ஓ – அவனோ வந்தான்?"
+    ]
+  },
+  {
+    title: "பெயர்ச்சொற்கள் – Nouns",
+    en: "A noun is a word that names a person, place, object, quality or concept.",
+    ta: "ஒரு பொருள், இடம், மனிதர், பண்பு அல்லது கருத்தின் பெயரைக் குறிக்கும் சொல் பெயர்ச்சொல் எனப்படும்.",
+    points: [
+      "மனிதர் – மாணவன்",
+      "இடம் – சென்னை",
+      "பொருள் – புத்தகம்",
+      "பண்பு – நன்மை",
+      "காலம் – இன்று"
+    ]
+  },
+  {
+    title: "வினைச்சொற்கள் – Verbs",
+    en: "A verb expresses an action, occurrence or state.",
+    ta: "ஒரு செயலை அல்லது நிகழ்வைக் குறிக்கும் சொல் வினைச்சொல் எனப்படும்.",
+    points: [
+      "படி – படித்தான்",
+      "ஓடு – ஓடினான்",
+      "எழுது – எழுதினான்",
+      "பாடு – பாடினான்"
+    ]
+  },
+  {
+    title: "ஆகுபெயர் – Transferred Meaning",
+    en: "A word used in place of another related meaning is called ஆகுபெயர். The meaning is understood through context.",
+    ta: "ஒரு பொருளின் பெயர் அதனுடன் தொடர்புடைய மற்றொரு பொருளுக்கு ஆகி வருவது ஆகுபெயர் எனப்படும்.",
+    points: [
+      "வெள்ளை வந்தது – வெள்ளை உடை அணிந்தவர் வந்தார்",
+      "ஊர் கூடியது – ஊர் மக்கள் கூடியனர்",
+      "சொல்லின் சூழல் சார்ந்த பொருளைக் கவனிக்க வேண்டும்."
+    ]
+  },
+  {
+    title: "தொகைநிலைத் தொடர்கள் – Compound Phrases",
+    en: "A phrase in which two or more words combine with an implied grammatical relationship is called a compound phrase.",
+    ta: "இரண்டு அல்லது அதற்கு மேற்பட்ட சொற்கள் இடையில் உருபு அல்லது சொல் மறைந்து வருவது தொகைநிலைத் தொடர் எனப்படும்.",
+    points: [
+      "வேற்றுமைத்தொகை",
+      "வினைத்தொகை",
+      "பண்புத்தொகை",
+      "உவமைத்தொகை",
+      "உம்மைத்தொகை",
+      "அன்மொழித்தொகை"
+    ]
+  },
+  {
+    title: "தொகாநிலைத் தொடர்கள் – Non-compound Phrases",
+    en: "A phrase in which words remain without being combined through omission of grammatical elements is called a non-compound phrase.",
+    ta: "சொற்கள் இடையில் எவ்வித உருபும் சொல்லும் மறையாமல் தனித்தனியாக நின்று பொருள் தருவது தொகாநிலைத் தொடர் எனப்படும்.",
+    points: [
+      "எழுவாய்த்தொடர்",
+      "விளித்தொடர்",
+      "வினைமுற்றுத்தொடர்",
+      "பெயரெச்சத்தொடர்",
+      "வினையெச்சத்தொடர்",
+      "வேற்றுமைத் தொகாநிலைத் தொடர்"
+    ]
+  }
+
 ];
