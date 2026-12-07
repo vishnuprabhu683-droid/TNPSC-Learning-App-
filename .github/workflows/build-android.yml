@@ -30,11 +30,13 @@ jobs:
           gradle-version: '8.9'
 
       - name: Copy website files into Android assets
-  run: |
-    mkdir -p android/app/src/main/assets/www
-    cp index.html android/app/src/main/assets/www/
-    cp ./*.js android/app/src/main/assets/www/
-    ls -la android/app/src/main/assets/www/
+        run: |
+          mkdir -p android/app/src/main/assets/www
+          cp index.html android/app/src/main/assets/www/
+          cp ./*.js android/app/src/main/assets/www/
+          echo "Files copied:"
+          ls -la android/app/src/main/assets/www/
+
 
       - name: Build Debug APK
         run: gradle -p android assembleDebug
