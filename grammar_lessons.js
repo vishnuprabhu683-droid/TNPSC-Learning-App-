@@ -111,3 +111,84 @@ const tnpscGrammarLessons = [
       "எட்டாம் – விளி"
     ]
   }
+
+  ,
+  {
+    title: "வேர்ச்சொல் – Root Words",
+    en: "A root word is the basic form of a word from which other words are formed.",
+    ta: "ஒரு சொல்லின் அடிப்படை வடிவம் வேர்ச்சொல் எனப்படும். வேர்ச்சொல்லிலிருந்து பல சொற்கள் உருவாகின்றன.",
+    points: [
+      "படி – படித்தான்",
+      "நட – நடந்தான்",
+      "ஓடு – ஓடினான்",
+      "பாடு – பாடினான்"
+    ]
+  },
+  {
+    title: "வினைமுற்று – Finite Verbs",
+    en: "A finite verb expresses a completed action or state and indicates tense, person, number or gender.",
+    ta: "காலம், திணை, பால், எண் ஆகியவற்றை உணர்த்தி முற்றுப்பெறும் வினைச்சொல் வினைமுற்று எனப்படும்.",
+    points: [
+      "அவன் படித்தான் – இறந்தகாலம்",
+      "அவன் படிக்கிறான் – நிகழ்காலம்",
+      "அவன் படிப்பான் – எதிர்காலம்",
+      "வினைமுற்று வாக்கியத்தை நிறைவு செய்கிறது."
+    ]
+  },
+  {
+    title: "வினையெச்சம் – Verbal Participles",
+    en: "A verbal participle is a verb form that depends on another verb to complete its meaning.",
+    ta: "தனித்து நின்று பொருள் முற்றுப்பெறாமல் மற்றொரு வினைச்சொல்லைச் சார்ந்து வருவது வினையெச்சம் எனப்படும்.",
+    points: [
+      "படித்து வந்தான்",
+      "ஓடி வந்தான்",
+      "பாடி மகிழ்ந்தான்",
+      "செய்து முடித்தான்"
+    ]
+  },
+  {
+    title: "பெயரெச்சம் – Adjectival Participles",
+    en: "A participial form that qualifies a noun is called an adjectival participle.",
+    ta: "பெயர்ச்சொல்லைக் கொண்டு முடியும் வினைச்சொல் வடிவம் பெயரெச்சம் எனப்படும்.",
+    points: [
+      "படித்த மாணவன்",
+      "வந்த மனிதன்",
+      "பாடிய பறவை",
+      "மலர்ந்த மலர்"
+    ]
+  },
+  {
+    title: "வினையாலணையும் பெயர்",
+    en: "A word formed from a verb that functions as a noun and refers to the person or thing performing the action.",
+    ta: "வினைச்சொல் அடிப்படையில் உருவாகி, செயலைச் செய்தவரைக் குறிக்கும் பெயர்ச்சொல் வினையாலணையும் பெயர் எனப்படும்.",
+    points: [
+      "வந்தவன்",
+      "படித்தவர்",
+      "பாடியவர்",
+      "வென்றவன்"
+    ]
+  },
+  {
+    title: "எதிர்ச்சொற்கள் – Antonyms",
+    en: "Words with opposite meanings are called antonyms.",
+    ta: "ஒரு சொல்லுக்கு எதிரான பொருளைத் தரும் சொல் எதிர்ச்சொல் எனப்படும்.",
+    points: [
+      "நன்மை × தீமை",
+      "உயர்வு × தாழ்வு",
+      "இன்பம் × துன்பம்",
+      "பகல் × இரவு",
+      "வெற்றி × தோல்வி"
+    ]
+  },
+  {
+    title: "பிழை திருத்தம் – Error Correction",
+    en: "Error correction involves identifying and correcting spelling, grammar and sentence construction mistakes.",
+    ta: "சொற்கள் மற்றும் வாக்கியங்களில் உள்ள எழுத்து, இலக்கணப் பிழைகளைக் கண்டறிந்து சரிசெய்வது பிழை திருத்தம் எனப்படும்.",
+    points: [
+      "எழுத்துப் பிழைகளைத் திருத்துதல்",
+      "சொற்பிழைகளைத் திருத்துதல்",
+      "இலக்கணப் பிழைகளைத் திருத்துதல்",
+      "வாக்கிய அமைப்பைப் பிழையின்றி எழுதுதல்"
+    ]
+  }
+];
