@@ -104,3 +104,43 @@ const tnpscTextbookLibrary = {
     note: "Official textbook catalogue. Subject and medium availability must be checked on each class page."
   }
 };
+
+function openTNPSCTextbookLibrary() {
+  const area = document.getElementById("content");
+  const lang = localStorage.getItem("tnpscLanguage") || "ta";
+  const tamil = lang === "ta";
+
+  if (!area) return;
+
+  area.innerHTML = `
+    <div class="card">
+      <button onclick="document.getElementById('content').innerHTML=''">
+        ← ${tamil ? "முகப்புக்குத் திரும்பு" : "Back to Home"}
+      </button>
+
+      <h2>📚 ${tamil
+        ? "தமிழ்நாடு மாநிலப் பாடநூல் நூலகம்"
+        : "Tamil Nadu State Board Textbook Library"}</h2>
+
+      <p>${tamil
+        ? "6 முதல் 12 ஆம் வகுப்பு வரை"
+        : "Classes 6 to 12"}</p>
+
+      ${tnpscTextbookLibrary.classes.map(cls => `
+        <div class="card">
+          <h3>${tamil ? cls.tamilName : cls.name}</h3>
+          <p>${tamil ? "பாடங்கள்" : "Subjects"}:
+            ${cls.subjects.join(", ")}
+          </p>
+          <a href="${cls.url}" target="_blank" rel="noopener">
+            <button>
+              ${tamil ? "பாடநூல்களைப் பார்க்க" : "View Textbooks"}
+            </button>
+          </a>
+        </div>
+      `).join("")}
+    </div>
+  `;
+
+  area.scrollIntoView({ behavior: "smooth" });
+}
