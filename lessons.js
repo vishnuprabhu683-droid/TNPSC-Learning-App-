@@ -122,6 +122,12 @@ const tnpscLessons = {
 if (typeof tnpscGrammarLessons !== "undefined") {
   tnpscLessons["Tamil Grammar"] = tnpscGrammarLessons;
 }
+if (typeof tnpscTamilLiteratureLessons !== "undefined") {
+  tnpscLessons["Tamil Literature"] = [
+    ...tnpscLessons["Tamil Literature"],
+    ...tnpscTamilLiteratureLessons
+  ];
+}
 if (typeof tnpscPolityLessons !== "undefined") {
   tnpscLessons["Indian Polity"] = tnpscPolityLessons;
 }
