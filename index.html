@@ -194,9 +194,23 @@ if (name === "Current Affairs") {
 }
 
   if (name === "Tamil") {
-    openTNPSCStudy("Tamil Literature", language);
-    return;
-  }
+  const area = document.getElementById("content");
+
+  area.innerHTML = `
+    <div class="card">
+      <h2>${language === "ta" ? "தமிழ் பாடப்பிரிவு" : "Tamil Learning"}</h2>
+
+      <button class="btn" onclick="openTNPSCStudy('Tamil Grammar', localStorage.getItem('tnpscLanguage') || 'ta')">
+        📖 ${language === "ta" ? "தமிழ் இலக்கணம்" : "Tamil Grammar"}
+      </button>
+
+      <button class="btn" onclick="openTNPSCStudy('Tamil Literature', localStorage.getItem('tnpscLanguage') || 'ta')">
+        📚 ${language === "ta" ? "தமிழ் இலக்கியம்" : "Tamil Literature"}
+      </button>
+    </div>
+  `;
+  return;
+}
 
   if (name === "General Studies") {
   openTNPSCStudy("General Studies", language);
