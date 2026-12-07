@@ -1503,4 +1503,505 @@ const grammarQuestionBank = [
   }
 }
 
+{
+  id: 2076,
+  subject: "Tamil Grammar",
+  topic: "இணைச்சொற்கள்",
+  class: "6",
+  source: "Tamil Nadu State Board Class 6 Tamil",
+  question: {
+    en: "Which pair consists of synonyms?",
+    ta: "இணைச்சொற்களைக் கொண்ட தொகுதி எது?"
+  },
+  options: {
+    en: ["அன்பு – பாசம்", "நன்மை – தீமை", "பகல் – இரவு", "உயரம் – தாழ்வு"],
+    ta: ["அன்பு – பாசம்", "நன்மை – தீமை", "பகல் – இரவு", "உயரம் – தாழ்வு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "அன்பு and பாசம் have similar meanings.",
+    ta: "அன்பு, பாசம் ஆகிய இரு சொற்களும் ஒத்த பொருளைக் குறிக்கின்றன."
+  }
+},
+{
+  id: 2077,
+  subject: "Tamil Grammar",
+  topic: "எதிர்ச்சொற்கள்",
+  class: "6",
+  source: "Tamil Nadu State Board Class 6 Tamil",
+  question: {
+    en: "What is the antonym of இனிமை?",
+    ta: "இனிமை என்பதன் எதிர்ச்சொல் எது?"
+  },
+  options: {
+    en: ["கசப்பு", "அழகு", "மகிழ்ச்சி", "அன்பு"],
+    ta: ["கசப்பு", "அழகு", "மகிழ்ச்சி", "அன்பு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "கசப்பு is commonly used as the opposite of இனிமை.",
+    ta: "இனிமை என்பதற்கு எதிரான பொருளைத் தருவது கசப்பு."
+  }
+},
+{
+  id: 2078,
+  subject: "Tamil Grammar",
+  topic: "ஒருபொருள் தரும் சொற்கள்",
+  class: "7",
+  source: "Tamil Nadu State Board Class 7 Tamil",
+  question: {
+    en: "Which word is a synonym of கடல்?",
+    ta: "கடல் என்பதன் இணைச்சொல் எது?"
+  },
+  options: {
+    en: ["ஆழி", "மலை", "காடு", "வயல்"],
+    ta: ["ஆழி", "மலை", "காடு", "வயல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "ஆழி is a Tamil word used to refer to the sea.",
+    ta: "ஆழி என்பது கடலைக் குறிக்கும் மற்றொரு தமிழ்ச் சொல்லாகும்."
+  }
+},
+{
+  id: 2079,
+  subject: "Tamil Grammar",
+  topic: "ஒருபொருள் தரும் சொற்கள்",
+  class: "7",
+  source: "Tamil Nadu State Board Class 7 Tamil",
+  question: {
+    en: "Which word is a synonym of மலை?",
+    ta: "மலை என்பதன் இணைச்சொல் எது?"
+  },
+  options: {
+    en: ["குன்று", "ஆறு", "கடல்", "நிலம்"],
+    ta: ["குன்று", "ஆறு", "கடல்", "நிலம்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "குன்று is a word referring to a hill or mountain.",
+    ta: "குன்று என்பது மலைப்பகுதியைக் குறிக்கும் இணைச்சொல்லாகும்."
+  }
+},
+{
+  id: 2080,
+  subject: "Tamil Grammar",
+  topic: "பல்பொருள் தரும் சொற்கள்",
+  class: "8",
+  source: "Tamil Nadu State Board Class 8 Tamil",
+  question: {
+    en: "The Tamil word கால் can refer to which of the following?",
+    ta: "கால் என்னும் சொல்லுக்கு வழங்கும் பொருள்களில் ஒன்று எது?"
+  },
+  options: {
+    en: ["Leg", "Mountain", "Cloud", "Flower"],
+    ta: ["உறுப்பு", "மலை", "மேகம்", "மலர்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "கால் can refer to a leg or foot; in other contexts it can have additional meanings.",
+    ta: "கால் என்பது உடல் உறுப்பான காலைக் குறிக்கும்; சூழலுக்கு ஏற்ப பிற பொருள்களையும் தரும்."
+  }
+},
+{
+  id: 2081,
+  subject: "Tamil Grammar",
+  topic: "பல்பொருள் தரும் சொற்கள்",
+  class: "8",
+  source: "Tamil Nadu State Board Class 8 Tamil",
+  question: {
+    en: "Which is a meaning of the Tamil word ஆறு?",
+    ta: "ஆறு என்னும் சொல்லின் ஒரு பொருள் எது?"
+  },
+  options: {
+    en: ["River", "House", "Bird", "Tree"],
+    ta: ["நதி", "வீடு", "பறவை", "மரம்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "ஆறு means river and can also mean the number six.",
+    ta: "ஆறு என்பது நதியைக் குறிக்கும்; எண்ணிக்கையில் ஆறு என்ற பொருளையும் தரும்."
+  }
+},
+{
+  id: 2082,
+  subject: "Tamil Grammar",
+  topic: "மரபுச் சொற்கள்",
+  class: "8",
+  source: "Tamil Nadu State Board Class 8 Tamil",
+  question: {
+    en: "Which is the conventional Tamil expression for the sound made by a cow?",
+    ta: "பசு எழுப்பும் ஒலிக்கான மரபுச் சொல் எது?"
+  },
+  options: {
+    en: ["கதறுதல்", "கத்துதல்", "முழங்குதல்", "கரைதல்"],
+    ta: ["கதறுதல்", "கத்துதல்", "முழங்குதல்", "கரைதல்"]
+  },
+  answer: 1,
+  explanation: {
+    en: "கத்துதல் is commonly used for the sound made by cattle.",
+    ta: "கத்துதல் என்பது கால்நடைகள் எழுப்பும் ஒலியைக் குறிக்கப் பயன்படுகிறது."
+  }
+},
+{
+  id: 2083,
+  subject: "Tamil Grammar",
+  topic: "விலங்குகளின் இளமைப் பெயர்கள்",
+  class: "8",
+  source: "Tamil Nadu State Board Class 8 Tamil",
+  question: {
+    en: "What is the young one of a cow called in Tamil?",
+    ta: "பசுவின் இளமைப் பெயர் எது?"
+  },
+  options: {
+    en: ["கன்று", "குட்டி", "பார்ப்பு", "பிள்ளை"],
+    ta: ["கன்று", "குட்டி", "பார்ப்பு", "பிள்ளை"]
+  },
+  answer: 0,
+  explanation: {
+    en: "The young one of a cow is called கன்று.",
+    ta: "பசுவின் இளமைப் பெயர் கன்று."
+  }
+},
+{
+  id: 2084,
+  subject: "Tamil Grammar",
+  topic: "விலங்குகளின் ஒலிகள்",
+  class: "8",
+  source: "Tamil Nadu State Board Class 8 Tamil",
+  question: {
+    en: "Which word describes the sound made by a lion?",
+    ta: "சிங்கம் எழுப்பும் ஒலியைக் குறிக்கும் சொல் எது?"
+  },
+  options: {
+    en: ["உறுமுதல்", "கீச்சிடுதல்", "கரைதல்", "கூவுதல்"],
+    ta: ["உறுமுதல்", "கீச்சிடுதல்", "கரைதல்", "கூவுதல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "உறுமுதல் describes the growling or roaring sound of a lion.",
+    ta: "உறுமுதல் என்பது சிங்கம் எழுப்பும் கர்ஜனை அல்லது உறுமல் ஒலியைக் குறிக்கும்."
+  }
+},
+{
+  id: 2085,
+  subject: "Tamil Grammar",
+  topic: "மரபுத்தொடர்",
+  class: "9",
+  source: "Tamil Nadu State Board Class 9 Tamil",
+  question: {
+    en: "What does the expression கண்ணில் மண் தூவுதல் mean?",
+    ta: "கண்ணில் மண் தூவுதல் என்ற மரபுத்தொடரின் பொருள் என்ன?"
+  },
+  options: {
+    en: ["To deceive someone", "To help someone", "To praise someone", "To welcome someone"],
+    ta: ["ஏமாற்றுதல்", "உதவி செய்தல்", "பாராட்டுதல்", "வரவேற்றல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "கண்ணில் மண் தூவுதல் means to deceive or mislead someone.",
+    ta: "கண்ணில் மண் தூவுதல் என்பது ஒருவரை ஏமாற்றுதல் அல்லது திசைதிருப்புதல் என்று பொருள்படும்."
+  }
+},
+{
+  id: 2086,
+  subject: "Tamil Grammar",
+  topic: "மரபுத்தொடர்",
+  class: "9",
+  source: "Tamil Nadu State Board Class 9 Tamil",
+  question: {
+    en: "What does the expression கை கொடுத்தல் mean?",
+    ta: "கை கொடுத்தல் என்ற மரபுத்தொடரின் பொருள் என்ன?"
+  },
+  options: {
+    en: ["To offer help", "To refuse help", "To punish someone", "To forget something"],
+    ta: ["உதவி செய்தல்", "உதவி மறுத்தல்", "தண்டித்தல்", "மறத்தல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "கை கொடுத்தல் means to help or support someone.",
+    ta: "கை கொடுத்தல் என்பது ஒருவருக்கு உதவி செய்தல் அல்லது துணை நிற்றல்."
+  }
+},
+{
+  id: 2087,
+  subject: "Tamil Grammar",
+  topic: "பழமொழி",
+  class: "9",
+  source: "Tamil Nadu State Board Class 9 Tamil",
+  question: {
+    en: "Complete the proverb: சிறு துளி ______.",
+    ta: "சிறு துளி ______ என்ற பழமொழியை நிறைவு செய்க."
+  },
+  options: {
+    en: ["பெரு வெள்ளம்", "பெரு மலை", "சிறு காற்று", "பெரு மரம்"],
+    ta: ["பெரு வெள்ளம்", "பெரு மலை", "சிறு காற்று", "பெரு மரம்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "The proverb சிறு துளி பெரு வெள்ளம் teaches that small contributions accumulate into something large.",
+    ta: "சிறு துளி பெரு வெள்ளம் என்பது சிறிய முயற்சிகள் சேர்ந்து பெரிய பயனைத் தரும் என்பதை உணர்த்துகிறது."
+  }
+},
+{
+  id: 2088,
+  subject: "Tamil Grammar",
+  topic: "பழமொழி",
+  class: "9",
+  source: "Tamil Nadu State Board Class 9 Tamil",
+  question: {
+    en: "Complete the proverb: அளவுக்கு மிஞ்சினால் ______.",
+    ta: "அளவுக்கு மிஞ்சினால் ______ என்ற பழமொழியை நிறைவு செய்க."
+  },
+  options: {
+    en: ["அமிர்தமும் நஞ்சு", "அறிவும் செல்வம்", "உழைப்பும் வெற்றி", "நன்மையும் இன்பம்"],
+    ta: ["அமிர்தமும் நஞ்சு", "அறிவும் செல்வம்", "உழைப்பும் வெற்றி", "நன்மையும் இன்பம்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "The proverb means that even something good can become harmful when taken in excess.",
+    ta: "அளவுக்கு மிஞ்சினால் அமிர்தமும் நஞ்சு என்பது அளவுக்கு அதிகமானால் நல்லதும் தீமையாகும் என்பதை உணர்த்துகிறது."
+  }
+},
+{
+  id: 2089,
+  subject: "Tamil Grammar",
+  topic: "சந்திப்பிழை திருத்தம்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the correctly joined expression.",
+    ta: "சரியான புணர்ச்சி அமைந்த தொடரைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["தமிழ்ப்பள்ளி", "தமிழ் பள்ளி", "தமிழ்பள்ளி", "தமிழ்-ப்பள்ளி"],
+    ta: ["தமிழ்ப்பள்ளி", "தமிழ் பள்ளி", "தமிழ்பள்ளி", "தமிழ்-ப்பள்ளி"]
+  },
+  answer: 0,
+  explanation: {
+    en: "தமிழ் + பள்ளி is commonly written as தமிழ்ப்பள்ளி with the appropriate joining consonant.",
+    ta: "தமிழ் + பள்ளி சேரும்போது தமிழ்ப்பள்ளி எனப் புணர்ந்து எழுதப்படுகிறது."
+  }
+},
+{
+  id: 2090,
+  subject: "Tamil Grammar",
+  topic: "எழுத்துப்பிழை திருத்தம்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the correctly spelled word.",
+    ta: "பிழையின்றி எழுதப்பட்ட சொல்லைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["பொறுப்பு", "பொருப்பு", "பொறுபு", "பொருபு"],
+    ta: ["பொறுப்பு", "பொருப்பு", "பொறுபு", "பொருபு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "பொறுப்பு is the correct spelling.",
+    ta: "பொறுப்பு என்பதே சரியான எழுத்து வடிவமாகும்."
+  }
+},
+{
+  id: 2091,
+  subject: "Tamil Grammar",
+  topic: "வாக்கியத் திருத்தம்",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Choose the grammatically correct sentence.",
+    ta: "இலக்கணப் பிழையற்ற வாக்கியத்தைத் தேர்ந்தெடுக்கவும்."
+  },
+  options: {
+    en: ["மாணவர்கள் பாடம் படித்தனர்.", "மாணவர்கள் பாடம் படித்தான்.", "மாணவர்கள் பாடம் படித்தது.", "மாணவர்கள் பாடம் படித்தாள்."],
+    ta: ["மாணவர்கள் பாடம் படித்தனர்.", "மாணவர்கள் பாடம் படித்தான்.", "மாணவர்கள் பாடம் படித்தது.", "மாணவர்கள் பாடம் படித்தாள்."]
+  },
+  answer: 0,
+  explanation: {
+    en: "மாணவர்கள் is plural, so படித்தனர் is the appropriate verb form.",
+    ta: "மாணவர்கள் என்பது பலர்பால்; அதற்கேற்ப படித்தனர் என்பது சரியான வினைமுற்று."
+  }
+},
+{
+  id: 2092,
+  subject: "Tamil Grammar",
+  topic: "இலக்கணக் குறிப்பு",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is the grammatical classification of the word அழகான in அழகான மலர்?",
+    ta: "அழகான மலர் என்ற தொடரில் அழகான என்னும் சொல்லின் இலக்கணக் குறிப்பு யாது?"
+  },
+  options: {
+    en: ["பெயரெச்சம்", "வினையெச்சம்", "வினைமுற்று", "இடைச்சொல்"],
+    ta: ["பெயரெச்சம்", "வினையெச்சம்", "வினைமுற்று", "இடைச்சொல்"]
+  },
+  answer: 0,
+  explanation: {
+    en: "அழகான qualifies the noun மலர் and functions as a noun-modifying adjectival form.",
+    ta: "அழகான என்பது மலர் என்னும் பெயரைத் தழுவி வருவதால் பெயரெச்சத் தன்மையுடையது."
+  }
+},
+{
+  id: 2093,
+  subject: "Tamil Grammar",
+  topic: "இலக்கணக் குறிப்பு",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "What is the grammatical classification of the word மெதுவாக?",
+    ta: "மெதுவாக என்னும் சொல்லின் இலக்கண வகை எது?"
+  },
+  options: {
+    en: ["வினையடை", "பெயர்ச்சொல்", "வினைமுற்று", "உருபு"],
+    ta: ["வினையடை", "பெயர்ச்சொல்", "வினைமுற்று", "உருபு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "மெதுவாக describes how an action is performed and functions as an adverb.",
+    ta: "மெதுவாக என்பது செயல் நிகழும் முறையைக் குறிக்கும் வினையடை."
+  }
+},
+{
+  id: 2094,
+  subject: "Tamil Grammar",
+  topic: "சொல்வகை",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Identify the pronoun in the sentence: அவன் பள்ளிக்குச் சென்றான்.",
+    ta: "அவன் பள்ளிக்குச் சென்றான் என்ற வாக்கியத்தில் இடம் பெற்றுள்ள பதிலிப்பெயர் எது?"
+  },
+  options: {
+    en: ["அவன்", "பள்ளி", "சென்றான்", "க்கு"],
+    ta: ["அவன்", "பள்ளி", "சென்றான்", "க்கு"]
+  },
+  answer: 0,
+  explanation: {
+    en: "அவன் is a pronoun used in place of a person's name.",
+    ta: "அவன் என்பது ஒருவரின் பெயருக்குப் பதிலாக வரும் பதிலிப்பெயர்."
+  }
+},
+{
+  id: 2095,
+  subject: "Tamil Grammar",
+  topic: "சொல்வகை",
+  class: "10",
+  source: "Tamil Nadu State Board Class 10 Tamil",
+  question: {
+    en: "Which word is an adjective in the phrase பெரிய வீடு?",
+    ta: "பெரிய வீடு என்ற தொடரில் பெயரடை எது?"
+  },
+  options: {
+    en: ["பெரிய", "வீடு", "இரண்டும்", "எதுவுமில்லை"],
+    ta: ["பெரிய", "வீடு", "இரண்டும்", "எதுவுமில்லை"]
+  },
+  answer: 0,
+  explanation: {
+    en: "பெரிய describes the noun வீடு and is an adjective.",
+    ta: "பெரிய என்பது வீடு என்னும் பெயரின் பண்பை விளக்குவதால் பெயரடையாகும்."
+  }
+},
+{
+  id: 2096,
+  subject: "Tamil Grammar",
+  topic: "எழுவாய் பயனிலை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Identify the subject (எழுவாய்) in the sentence: குமார் புத்தகம் படித்தான்.",
+    ta: "குமார் புத்தகம் படித்தான் என்ற வாக்கியத்தில் எழுவாய் எது?"
+  },
+  options: {
+    en: ["குமார்", "புத்தகம்", "படித்தான்", "எதுவுமில்லை"],
+    ta: ["குமார்", "புத்தகம்", "படித்தான்", "எதுவுமில்லை"]
+  },
+  answer: 0,
+  explanation: {
+    en: "குமார் is the subject performing the action.",
+    ta: "செயலைச் செய்பவன் குமார் என்பதால் அவனே எழுவாய்."
+  }
+},
+{
+  id: 2097,
+  subject: "Tamil Grammar",
+  topic: "எழுவாய் பயனிலை",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Identify the predicate (பயனிலை) in the sentence: மலர் மலர்ந்தது.",
+    ta: "மலர் மலர்ந்தது என்ற வாக்கியத்தில் பயனிலை எது?"
+  },
+  options: {
+    en: ["மலர்", "மலர்ந்தது", "இரண்டும்", "எதுவுமில்லை"],
+    ta: ["மலர்", "மலர்ந்தது", "இரண்டும்", "எதுவுமில்லை"]
+  },
+  answer: 1,
+  explanation: {
+    en: "மலர்ந்தது states what happened to the subject and is the predicate.",
+    ta: "எழுவாயைப் பற்றிக் கூறும் மலர்ந்தது என்பது பயனிலையாகும்."
+  }
+},
+{
+  id: 2098,
+  subject: "Tamil Grammar",
+  topic: "தொடரமைப்பு",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "Which sentence is in the passive voice?",
+    ta: "செயப்பாட்டு வினை அமைந்த வாக்கியம் எது?"
+  },
+  options: {
+    en: ["ராமன் கதவைத் திறந்தான்.", "கதவு ராமனால் திறக்கப்பட்டது.", "ராமன் ஓடினான்.", "அவன் பாடினான்."],
+    ta: ["ராமன் கதவைத் திறந்தான்.", "கதவு ராமனால் திறக்கப்பட்டது.", "ராமன் ஓடினான்.", "அவன் பாடினான்."]
+  },
+  answer: 1,
+  explanation: {
+    en: "கதவு ராமனால் திறக்கப்பட்டது expresses the action as being done to the subject, so it is passive voice.",
+    ta: "கதவு ராமனால் திறக்கப்பட்டது என்ற வாக்கியத்தில் செயல் செயப்படுபொருளை மையமாகக் கொண்டு கூறப்படுவதால் இது செயப்பாட்டு வினை."
+  }
+},
+{
+  id: 2099,
+  subject: "Tamil Grammar",
+  topic: "சொற்பொருள்",
+  class: "11",
+  source: "Tamil Nadu State Board Class 11 Tamil",
+  question: {
+    en: "What is the opposite of the Tamil word அறம்?",
+    ta: "அறம் என்பதற்கு எதிரான கருத்தைக் குறிக்கும் சொல் எது?"
+  },
+  options: {
+    en: ["நீதி", "தீமை", "நன்மை", "ஒழுக்கம்"],
+    ta: ["நீதி", "தீமை", "நன்மை", "ஒழுக்கம்"]
+  },
+  answer: 1,
+  explanation: {
+    en: "தீமை expresses the opposite idea to அறம் in this context.",
+    ta: "இச்சூழலில் அறம் என்பதற்கு எதிரான கருத்தைத் தருவது தீமை."
+  }
+},
+{
+  id: 2100,
+  subject: "Tamil Grammar",
+  topic: "இலக்கணத் தொகுப்பு",
+  class: "12",
+  source: "Tamil Nadu State Board Class 12 Tamil",
+  question: {
+    en: "Which of the following is NOT one of the traditional five divisions of Tamil grammar?",
+    ta: "தமிழ் மரபிலக்கணத்தின் ஐந்து பிரிவுகளில் சேராதது எது?"
+  },
+  options: {
+    en: ["எழுத்து", "சொல்", "யாப்பு", "அறிவியல்"],
+    ta: ["எழுத்து", "சொல்", "யாப்பு", "அறிவியல்"]
+  },
+  answer: 3,
+  explanation: {
+    en: "The five traditional divisions are எழுத்து, சொல், பொருள், யாப்பு and அணி.",
+    ta: "எழுத்து, சொல், பொருள், யாப்பு, அணி ஆகியவை தமிழ் மரபிலக்கணத்தின் ஐந்து பிரிவுகள். அறிவியல் இதில் சேராது."
+  }
+}
+
 ];
