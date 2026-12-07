@@ -106,18 +106,21 @@ document.getElementById('content').innerHTML=
 '<div class="card"><h2>'+name+'</h2><p>இந்தப் பகுதி விரைவில் பாடங்கள் மற்றும் பயிற்சி வினாக்களுடன் உருவாக்கப்படும்.</p><p>Study • Practice • Improve</p><button onclick="document.getElementById(\'content\').innerHTML=\'\'">Back to Home</button></div>';
 document.getElementById('content').scrollIntoView({behavior:'smooth'});
 }
+
 </script>
 
 <script src="questions.js"></script>
 <script src="tamil_literature_questions.js"></script>
 <script src="grammar_questions.js"></script>
-<script src="quiz.js"></script>
+
 <script src="polity_lessons.js"></script>
 <script src="history_lessons.js"></script>
 <script src="current_affairs.js"></script>
 <script src="grammar_lessons.js"></script>
 <script src="tnpsc_tamil_literature.js"></script>
 <script src="lessons.js"></script>
+
+<script src="quiz.js"></script>
 <script src="previous_papers.js"></script>
 <script src="progress.js"></script>
 <script src="membership.js"></script>
@@ -125,6 +128,7 @@ document.getElementById('content').scrollIntoView({behavior:'smooth'});
 
 <script>
 const oldOpenSection = openSection;
+
 
 openSection = function(name) {
   const language =
