@@ -189,13 +189,14 @@ if (name === "Current Affairs") {
   openTNPSCStudy("Current Affairs", language);
   return;
 }
-if (name === "Current Affairs") {
-  openTNPSCStudy("Current Affairs", language);
-  return;
-}
 
   if (name === "Tamil") {
   const area = document.getElementById("content");
+  if (!area) return;
+
+  document.querySelectorAll("main > *:not(#content)").forEach(el => {
+    el.style.setProperty("display", "none", "important");
+  });
 
   area.innerHTML = `
     <div class="card">
